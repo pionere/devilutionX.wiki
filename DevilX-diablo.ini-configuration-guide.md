@@ -1,4 +1,4 @@
-# DevilX diablo.ini configuration guide
+
 
 The config folder path may differ depending on OS version and security settings, but will normally be as follows:
 - macOS `~/Library/Application Support/diasurgical/devilx`
