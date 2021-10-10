@@ -1,4 +1,4 @@
-Run the DevilutionX executable with additional parameters to change its behavior. For in-game options see [diablo.ini](https://github.com/pionere/devilutionX/wiki/DevilX-diablo.ini-configuration-guide).
+Run the DevilutionX executable with additional parameters to change its behavior. For in-game options see [diablo.ini](https://github.com/pionere/devilutionX/wiki/DevilutionX-diablo.ini-configuration-guide).
 
 [[Help and version]](#Help)
 [[Config path and files]](#ConfigDir)
