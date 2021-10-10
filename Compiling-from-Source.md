@@ -18,4 +18,4 @@ Notable compiler options (default value):
 - SCREEN_HEIGHT : Build with hardcoded screen height value
 - MPQONE : Merge the mpq files to a single file. Takes a few minutes, but required to be done only once.
 
-Detailed compiling instructions can be found [here](https://github.com/pionere/devilutionX/master/docs/building.md).
+Detailed compiling instructions can be found [here](https://github.com/pionere/devilutionX/blob/master/docs/building.md).
