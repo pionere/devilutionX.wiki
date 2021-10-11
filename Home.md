@@ -9,7 +9,7 @@ Welcome to the DevilutionX wiki!
 </blockquote></details>
 <details><summary>Modders</summary><blockquote>
 
-[Game Assets](https://github.com/pionere/devilutionX/wiki/Asset-File-Formats)  
+[Game Assets](https://github.com/pionere/devilutionX/wiki/Game-Assets)  
 [D1 Graphics Tool](https://github.com/savagesteel/d1-graphics-tool)  
 [Converters](https://github.com/pionere/devilutionX/tree/master/tools)
 
