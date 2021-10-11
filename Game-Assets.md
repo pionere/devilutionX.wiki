@@ -42,10 +42,15 @@ Assets used by Diablo:
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)  
         ~6 palette files per dungeon type
 
-* metadata: .[min](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md), .[til](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md), .sol, .tmi, .amp
+* metadata:
+	* .[min](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) sub-tiles (definition of micro-groups)
+	* .[til](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) tiles (definition of sub-tile quads)
+	* .[sol](https://github.com/pionere/d1-file-formats/blob/sol/PC-Mac/SOL.md) sub-tile flags (blocks path, light, missile etc...)
+	* .[tmi](https://github.com/pionere/devilutionX/wiki/TMI-File-Format) sub-tile draw-flags (transparent, redraw, foliage...)
+	* .[amp](https://github.com/pionere/d1-file-formats/blob/amp/PC-Mac/AMP.md) optional automap types.
 
-* mapdata: .[dun](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/DUN.md)  
-	One .[dun](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/DUN.md) file for each setmap or setmap-piece.		
+* mapdata: .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md)  
+	One .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md) file for each setmap or setmap-piece.		
 
 </details>
 <details><summary><b>Objects</b></summary>
