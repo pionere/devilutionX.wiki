@@ -1,8 +1,10 @@
-Assets used by Diablo:
+# Asset Groups
 
 <details><summary><b>Menu UI</b></summary>
 
 * gfxfile: .[pcx](https://en.wikipedia.org/wiki/PCX)
+	* background
+	* widescreen background (optional)
 	* fonts
 	* buttons
 	* logo, class selector
@@ -15,7 +17,7 @@ Assets used by Diablo:
 * gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md), *w.[pcx](https://en.wikipedia.org/wiki/PCX) (widescreen)  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file which contains the static image of the cutscene (.[pcx](https://en.wikipedia.org/wiki/PCX) contains the widescreen part of the image)
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)
-         one palette file for each cutscene  
+        One palette file for each cutscene.  
  * videos: .[smk](https://en.wikipedia.org/wiki/Smacker_video) videos (intro + quests)
 
 </details>
@@ -23,6 +25,7 @@ Assets used by Diablo:
 
 * gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)
 	* panels (talk/quest/char/inventory/spellbook/teams/golddrop)
+	* cursors (see Items)
 	* menu button
 	* fonts
 	* belt
@@ -58,7 +61,8 @@ Assets used by Diablo:
 * gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per object type containing the image of the object depending on its placement and/or interaction state, or a sequence of images in case of animated objects
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
-	One .[wav](https://en.wikipedia.org/wiki/WAV) file which is played only for specific object types. E.g. when a shrine is activated or a barrel is destroyed.
+	One .[wav](https://en.wikipedia.org/wiki/WAV) file which is played only for specific object types.  
+	E.g. when a shrine is activated or a barrel is destroyed.
 
 </details>
 <details><summary><b>Items</b></summary>
@@ -80,7 +84,7 @@ Assets used by Diablo:
 	9 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files per class per armor type per weapon type with as(st)/aw(wl)/at/ht/lm/fm/qm/dt/bl suffix which are used to display the player when it stands(in town)/walks(in town)/attacks/got hit/cast light/cast fire/cast magic/dies/blocks  
 	8 groups of images for the 8 directions
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
-	more than 40 sfx-sets which are class dependent, 4 casting effects + swing, walk, block sfx which are not class dependent
+	more than 40 sfx-sets which are class dependent, 4 casting effects + swing, walk, block sfx which are not class dependent.
 
 </details>
 <details><summary><b>Towners</b></summary>
@@ -94,14 +98,14 @@ Assets used by Diablo:
 <details><summary><b>Monsters</b></summary>
 
 * gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
-	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with n/w/a/h/d/s suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action  
+	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with n/w/a/h/d/s suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
 	8 groups of images for the 8 directions  
 	e.g. MyMonstern.cl2, MyMonsterw.cl2, MyMonstera.cl2, MyMonsterh.cl2...  
 	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)
 	One trn file per monster type to alter the color of the monster
-* sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
+* sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	4 .[wav](https://en.wikipedia.org/wiki/WAV) files with a/h/d/s suffix which are played when the monster
-		attacks/got hit/die/perform a special action
+		attacks/got hit/die/perform a special action.  
 	e.g. MyMonstera.wav, MyMonsterh.wav, MyMonsterd.wav, MyMonsters.wav
 
 </details>
@@ -110,9 +114,13 @@ Assets used by Diablo:
 * gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
 	One or more .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files. In case of one .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) file the animation is either non-directional, or the frame is selected based on the direction and the animation is 'locked'. In case of multiple .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files the animation file is selected based on the direction.  
 	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)  
-	One trn file per missile type to alter the color of the missile
+	One trn file per missile type to alter the color of the missile.
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
-	0 or more .wav files which are played when the missile is launched  
-	0 or more .wav files which are played on impact of the missile  
+	0 or more .wav files which are played when the missile is launched.  
+	0 or more .wav files which are played on impact of the missile.  
 
 </details>
+
+
+## Remarks
+In the menu the palette of the background is used as the system palette, while in-game the palette of the dungeon defines the colors of the assets.
