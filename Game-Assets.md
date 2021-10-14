@@ -39,11 +39,11 @@
 <details><summary><b>Dungeon</b></summary>
 
 * gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) (level CEL files), *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) (regular CEL file in town, regular CEL file with header in dungeon)  
-        One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) file per dungeon types which contain the micros of the sub-tile and one optional *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) file might be added to each sub-tile.  
+        One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) file per dungeon types which contains the micros of the sub-tile and one optional *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) file might be added to each sub-tile.  
         When processing a sub-tile, the content of .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) is drawn first.  
 	Then the items/objects/players/monsters are drawn. The content of *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) is drawn at the end.
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)  
-        ~6 palette files per dungeon type
+        ~6 palette files per dungeon type. Randomized, used only one at a time.
 
 * metadata:
 	* .[min](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) sub-tiles (definition of micro-groups)
@@ -62,14 +62,13 @@
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per object type containing the image of the object depending on its placement and/or interaction state, or a sequence of images in case of animated objects
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	One .[wav](https://en.wikipedia.org/wiki/WAV) file which is played only for specific object types.  
-	E.g. when a shrine is activated or a barrel is destroyed.
+	e.g. when a shrine is activated or a barrel is destroyed.
 
 </details>
 <details><summary><b>Items</b></summary>
 
-* gfxfile: Objcurs.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) + .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
-	Objcurs.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)
- contains the images of the item (in inventory or on cursor) +  
+* gfxfile: `Objcurs.cel` + .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
+	`Objcurs.cel` contains the images of the item (in inventory or on cursor) +  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per cursor type which contains the drop animation of the item and the item image if it is on the floor (last frame of the drop animation)  
 	special case: MAGIC_ROCK - the drop animation is used as normal animation
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
@@ -81,8 +80,15 @@
 <details><summary><b>Players</b></summary>
 
 * gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
-	9 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files per class per armor type per weapon type with as(st)/aw(wl)/at/ht/lm/fm/qm/dt/bl suffix which are used to display the player when it stands(in town)/walks(in town)/attacks/got hit/cast light/cast fire/cast magic/dies/blocks  
-	8 groups of images for the 8 directions
+	9 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _AS_(_ST_)/_AW_(_WL_)/_AT_/_HT_/_LM_/_FM_/_QM_/_DT_/_BL_ suffix
+
+	* per class (Warrior: _W_, Rogue: _R_, Sorceror: _S_, Monk: _M_, Bard: _R_, Barbarian: _W_)
+	* per armor type (Light: _L_, Medium: _M_, Heavy: _H_)
+	* per weapon type (Unarmed: _N_, Shield: _U_, Sword: _S_, Sword + Shield: _D_, Bow: _B_, Axe: _A_, Mace: _M_, Mace + Shield: _H_, Staff: _T_)
+
+	which are used to display the player when it stands(in town)/walks(in town)/attacks/got hit/cast light/cast fire/cast magic/dies/blocks  
+	8 groups of images for the 8 directions  
+	e.g. `WHSAW.cl2` (warrior in heavy armor with sword walking in dungeon)
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	more than 40 sfx-sets which are class dependent, 4 casting effects + swing, walk, block sfx which are not class dependent.
 
@@ -98,26 +104,27 @@
 <details><summary><b>Monsters</b></summary>
 
 * gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
-	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with n/w/a/h/d/s suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
+	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _N_/_W_/_A_/_H_/_D_/_S_ suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
 	8 groups of images for the 8 directions  
-	e.g. MyMonstern.cl2, MyMonsterw.cl2, MyMonstera.cl2, MyMonsterh.cl2...  
+	e.g. `MonsterN.cl2` (Monster standing)  
 	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)
 	One trn file per monster type to alter the color of the monster
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
-	4 .[wav](https://en.wikipedia.org/wiki/WAV) files with a/h/d/s suffix which are played when the monster
+	4 .[wav](https://en.wikipedia.org/wiki/WAV) files with _A_/_H_/_D_/_S_ suffix which are played when the monster
 		attacks/got hit/die/perform a special action.  
-	e.g. MyMonstera.wav, MyMonsterh.wav, MyMonsterd.wav, MyMonsters.wav
+	e.g. `MonsterA.wav` (Monster attacking)
 
 </details>
 <details><summary><b>Missiles</b></summary>
 
 * gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
 	One or more .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files. In case of one .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) file the animation is either non-directional, or the frame is selected based on the direction and the animation is 'locked'. In case of multiple .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files the animation file is selected based on the direction.  
+	e.g. `Scubmisb.cl2` (flare of a Snow Witch), `Fireba5.cl2` (fireball to west), `FArrow9.cl2` (fire-arrow to north)  
 	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)  
 	One trn file per missile type to alter the color of the missile.
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
-	0 or more .wav files which are played when the missile is launched.  
-	0 or more .wav files which are played on impact of the missile.  
+	0 or more .[wav](https://en.wikipedia.org/wiki/WAV) files which are played when the missile is launched.  
+	0 or more .[wav](https://en.wikipedia.org/wiki/WAV) files which are played on impact of the missile.  
 
 </details>
 
