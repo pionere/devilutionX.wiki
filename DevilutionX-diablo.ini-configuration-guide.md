@@ -7,20 +7,38 @@ The config folder path may differ depending on OS version and security settings,
 
 You can specify the location by setting the `--config-dir` argument when starting the program.
 
-By changing diablo.ini, you can configure the game to your liking.
+By changing [diablo.ini](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/diablo.ini), you can configure the game to your liking.
 The options are divided into sections, where each adjustment comes with an individual description.
 Setting a value outside the allowed parameters will cause the game to ignore the setting and use the built-in defaults.
 The values next to the configuration entry are the defaults as the game generates the file.
 
-[[devilutionx]](#devilutionx)
 [[Diablo]](#Diablo)
+[[Graphics]](#Graphics)
+[[Audio]](#Audio)
 [[Network]](#Network)
 [[NetMsg]](#NetMsg)
 [[Controller]](#Controller)
 [[Controls]](#Controls)
 
+# [Diablo]
+### `Intro=1`
+0=disabled, 1=enabled;
+Enable/disable Intro cinematic.
 
-# [devilutionx]
+### `Direct FileAccess=0`
+0=disabled, 1=enabled;
+When enabled game assets can be loaded from the game folder instead of the mpq file.
+
+### `Game Speed=25`
+25=Min, 25=Default, 50=Max;
+Adjust the rate at which game events take place. Besides the max, this will also be caped by your fps.
+Beware! It affects not only the player but also the monsters.
+
+### `Grab Input=0`
+0=disabled, 1=enabled;
+When enabled mouse is locked to the game window.
+
+# [Graphics]
 ### `Width=640`
 ### `Height=480`
 These settings affect the game's internal resolution and determine your view area.
@@ -55,32 +73,9 @@ Forces waiting for Vertical Sync. Prevents tearing effect when drawing a frame. 
 0=disabled, 1=enabled;
 When enabled FPS is limited to avoid high CPU load. When disabled the FPS will go as high as your CPU will allow.
 
-### `Grab Input=0`
+### `Show FPS=0`
 0=disabled, 1=enabled;
-When enabled mouse is locked to the game window.
-
-### `Game Speed=25`
-25=Min, 25=Default, 50=Max;
-Adjust the rate at which game events take place. Besides the max, this will also be caped by your fps.
-Beware! It affects not only the player but also the monsters.
-
-### `Direct FileAccess=0`
-0=disabled, 1=enabled;
-When enabled game assets can be loaded from the game folder instead of the mpq file.
-
-
-# [Diablo]
-### `Intro=1`
-0=disabled, 1=enabled;
-Enable/disable Intro cinematic.
-
-### `Sound Volume=0`
-0=Max Volume, -1600=No Sound;
-Adjust sound volume.
-
-### `Music Volume=0`
-0=Max Volume, -1600=No Music;
-Adjust music volume.
+When enabled an FPS counter is displayed on the top left corner.
 
 ### `Gamma Correction=100`
 Min=100, Max=30;
@@ -89,6 +84,15 @@ Adjust game brightness setting the lower the number the brighter the screen.
 ### `Color Cycling=1`
 0=disabled, 1=enabled;
 Enable color cycling effect used for water, lava, and acid animation.
+
+# [Audio]
+### `Sound Volume=0`
+0=Max Volume, -1600=No Sound;
+Adjust sound volume.
+
+### `Music Volume=0`
+0=Max Volume, -1600=No Music;
+Adjust music volume.
 
 # [Network]
 ### `Bind Address=127.0.0.1`
@@ -99,7 +103,6 @@ Default port of hosted games.
 
 ### `Latency=80`
 Expected average latency of hosted games. Only used if game was not compiled with ADAPTIVE_NETUPDATE.
-
 
 # [NetMsg]
 ### `QuickMsg00=I need help! Come Here!`
@@ -113,7 +116,6 @@ Sets the message sent when the quick-message button (F7 by default) is pressed.
 
 ### `QuickMsg03=Now you DIE!`
 Sets the message sent when the quick-message button (F8 by default) is pressed.
-
 
 # [Controller]
 ### `sdl2_controller_mapping=`
