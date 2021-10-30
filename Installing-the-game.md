@@ -5,4 +5,4 @@ Download the latest [DevilutionX release](https://github.com/pionere/devilutionX
 - Copy `DIABDAT.MPQ` from the CD or GOG-installation (or [extract it from the GoG installer](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer)) to the DevilutionX folder.
 - To run the Hellfire expansion you will need to also copy `hellfire.mpq`, `hfmonk.mpq`, `hfmusic.mpq` and `hfvoice.mpq`.
 
-For more detailed instructions: [Installation Instructions](https://github.com/pionere/devilutionX/blob/master/docs/installing.md).
+For more detailed instructions: [Installation Instructions](https://github.com/pionere/devilutionX/blob/master/docs/installing.md#installing).
