@@ -14,7 +14,7 @@
 </details>
 <details><summary><b>Cutscenes</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md), *w.[pcx](https://en.wikipedia.org/wiki/PCX) (widescreen)  
+* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*, .[pcx](https://en.wikipedia.org/wiki/PCX) (widescreen)  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file which contains the static image of the cutscene (.[pcx](https://en.wikipedia.org/wiki/PCX) contains the widescreen part of the image)
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)
         One palette file for each cutscene.  
@@ -23,9 +23,9 @@
 </details>
 <details><summary><b>In-Game UI</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)
+* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*
 	* panels (talk/quest/char/inventory/spellbook/teams/golddrop)
-	* cursors (see Items)
+	* cursors** (see Items)
 	* menu button
 	* fonts
 	* belt
@@ -38,7 +38,7 @@
 </details>
 <details><summary><b>Dungeon</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) (level CEL files), *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) (regular CEL file in town, regular CEL file with header in dungeon)  
+* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) (level CEL file for the normal tiles), *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) (CEL file for the special tiles in town\* and in dungeon\*\*)  
         One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) file per dungeon types which contains the micros of the sub-tile and one optional *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) file might be added to each sub-tile.  
         When processing a sub-tile, the content of .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) is drawn first.  
 	Then the items/objects/players/monsters are drawn. The content of *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) is drawn at the end.
@@ -58,7 +58,7 @@
 </details>
 <details><summary><b>Objects</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
+* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per object type containing the image of the object depending on its placement and/or interaction state, or a sequence of images in case of animated objects
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	One .[wav](https://en.wikipedia.org/wiki/WAV) file which is played only for specific object types.  
@@ -67,7 +67,7 @@
 </details>
 <details><summary><b>Items</b></summary>
 
-* gfxfile: `Objcurs.cel` + .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
+* gfxfile: `Objcurs.cel`** + .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
 	`Objcurs.cel` contains the images of the item (in inventory or on cursor) +  
 	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per cursor type which contains the drop animation of the item and the item image if it is on the floor (last frame of the drop animation)  
 	special case: MAGIC_ROCK - the drop animation is used as normal animation
@@ -95,7 +95,7 @@
 </details>
 <details><summary><b>Towners</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)  
+* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
 	a sequence of images to animate the towners
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	greeting sfx + quest messages
@@ -129,5 +129,11 @@
 </details>
 
 
+\* CEL file without [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header)
+
+** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header) (only the first frame is used)
+
+
 ## Remarks
-In the menu the palette of the background is used as the system palette, while in-game the palette of the dungeon defines the colors of the assets.
+* In the menu the palette of the background is used as the system palette, while in-game the palette of the dungeon defines the colors of the assets.
+* In case of the cl2 files only the first entry from each [frame](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
