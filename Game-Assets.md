@@ -2,22 +2,22 @@
 
 <details><summary><b>Menu UI</b></summary>
 
-* gfxfile: .[pcx](https://en.wikipedia.org/wiki/PCX)
-	* background
-	* widescreen background (optional)
-	* fonts
-	* buttons
-	* logo, class selector
+* gfxfile:
+	* .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
+	background, fonts, buttons, logo, class selector
+	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md):
+        menu.pal for generic screens, credits.pal for the credits screen.
  * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* menu move/selection sfx
 
 </details>
 <details><summary><b>Cutscenes</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*, .[pcx](https://en.wikipedia.org/wiki/PCX) (widescreen)  
-	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file which contains the static image of the cutscene (.[pcx](https://en.wikipedia.org/wiki/PCX) contains the widescreen part of the image)
-	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)
-        One palette file for each cutscene.  
+* gfxfile:
+	* .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
+	the static image of the cutscene
+	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md):
+	one palette file for each cutscene.  
  * videos: .[smk](https://en.wikipedia.org/wiki/Smacker_video) videos (intro + quests)
 
 </details>
@@ -43,7 +43,7 @@
         When processing a sub-tile, the content of .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) is drawn first.  
 	Then the items/objects/players/monsters are drawn. The content of *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) is drawn at the end.
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)  
-        ~6 palette files per dungeon type. Randomized, used only one at a time.
+        ~6 palette files per dungeon type. Randomized, used only one at a time. The last half of the palette is the same in each file to display common assets (items, panels, missiles, players, etc..) properly.
 
 * metadata:
 	* .[min](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) sub-tiles (definition of micro-groups)
@@ -135,5 +135,4 @@
 
 
 ## Remarks
-* In the menu the palette of the background is used as the system palette, while in-game the palette of the dungeon defines the colors of the assets.
 * In case of the cl2 files only the first entry from each [frame](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
