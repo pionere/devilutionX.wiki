@@ -79,7 +79,7 @@
 </details>
 <details><summary><b>Players</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
+* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
 	9 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _AS_(_ST_)/_AW_(_WL_)/_AT_/_HT_/_LM_/_FM_/_QM_/_DT_/_BL_ suffix
 
 	* per class (Warrior: _W_, Rogue: _R_, Sorceror: _S_, Monk: _M_, Bard: _R_, Barbarian: _W_)
@@ -103,7 +103,7 @@
 </details>
 <details><summary><b>Monsters</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
+* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
 	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _N_/_W_/_A_/_H_/_D_/_S_ suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
 	8 groups of images for the 8 directions  
 	e.g. `MonsterN.cl2` (Monster standing)  
@@ -117,7 +117,7 @@
 </details>
 <details><summary><b>Missiles</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)  
+* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)*  
 	One or more .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files. In case of one .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) file the animation is either non-directional, or the frame is selected based on the direction and the animation is 'locked'. In case of multiple .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files the animation file is selected based on the direction.  
 	e.g. `Scubmisb.cl2` (flare of a Snow Witch), `Fireba5.cl2` (fireball to west), `FArrow9.cl2` (fire-arrow to north)  
 	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)  
@@ -129,9 +129,9 @@
 </details>
 
 
-\* CEL file without [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header)
+\* CEL file without [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 without [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
-** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header) (only the first frame is used)
+** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header) (only the first frame is used), CL2 with [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
 
 ## Remarks
