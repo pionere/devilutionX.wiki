@@ -133,6 +133,26 @@
 
 ** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header) (only the first frame is used), CL2 with [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
-
 ## Remarks
 * In case of the cl2 files only the first entry from each [frame](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
+
+## Palettes
+### Half-unique palettes
+* main menu
+* dungeon levels
+
+Normally the upper 128 bytes (and the first byte) of the palette is shared throughout of the game. These colors are used to draw generic assets like UI, cursor, players, monsters, items, missiles. The first byte is always black, while the upper 128 bytes are shades of blue(8), red(8), yellow(8), orange(8), beige(16), light-blue(16), light-yellow(16), light-orange(16), light-red(16) and gray(16).
+
+The lower 127 bytes are context specific colors. These are used to draw the dungeon, the pages of the main menu, etc...
+Some colors are reserved for special effects in dungeon:
+* Caves (1-31): lava flow
+* Hell (1-30): chaos/boiling
+* Nest (1-32): acid lakes
+* Crypt (1-32): lava flow
+
+### Unique palettes
+* credits
+* cutscenes
+
+Specific screens have completely unique palettes. This means the whole palette is used to draw the screen (in turn the mouse is not shown).
+
