@@ -146,9 +146,9 @@ Normally the upper 128 bytes (and the first byte) of the palette is shared throu
 The lower 127 bytes are context specific colors. These are used to draw the dungeon, the pages of the main menu, etc...
 Some colors are reserved for special effects in dungeon:
 * Caves (1-31): lava flow
-* Hell (1-30): chaos/boiling
-* Nest (1-32): acid lakes
-* Crypt (1-32): lava flow
+* Hell (1-31): chaos/boiling
+* Nest (1-31): acid lakes
+* Crypt (1-31): lava flow
 
 ### Unique palettes
 * credits
