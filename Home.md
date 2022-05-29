@@ -18,6 +18,6 @@ Welcome to the DevilutionX wiki!
 <details><summary>Developers</summary><blockquote>
 
 [Compiling DevilutionX](https://github.com/pionere/devilutionX/wiki/Compiling-from-Source)  
-[Game Assets](https://github.com/pionere/devilutionX/wiki/Asset-File-Formats)
+[Game Assets](https://github.com/pionere/devilutionX/wiki/Game-Assets)
 
 </blockquote></details>
