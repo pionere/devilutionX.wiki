@@ -16,6 +16,7 @@ The values next to the configuration entry are the defaults as the game generate
 [[Graphics]](#Graphics)
 [[Audio]](#Audio)
 [[Network]](#Network)
+[[GameUI]](#GameUI)
 [[NetMsg]](#NetMsg)
 [[Controller]](#Controller)
 [[Controls]](#Controls)
@@ -103,6 +104,25 @@ Default port of hosted games.
 
 ### `Latency=80`
 Expected average latency of hosted games. Only used if game was not compiled with ADAPTIVE_NETUPDATE.
+
+# [GameUI]
+### `BeltX=0` and `BeltY=343`
+Set top left corner of the belt.
+
+### `InvX=346` and `InvY=0`
+Set top left corner of the inventory.
+
+### `CharX=0` and `CharY=0`
+Set top left corner of the character sheet.
+
+### `BookX=346` and `BookY=0`
+Set top left corner of the skill book.
+
+### `TeamX=0` and `TeamY=343`
+Set top left corner of the teams list.
+
+### `QuestX=0` and `QuestY=0`
+Set top left corner of the quests list.
 
 # [NetMsg]
 ### `QuickMsg00=I need help! Come Here!`
