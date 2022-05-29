@@ -156,3 +156,12 @@ Some colors are reserved for special effects in dungeon:
 
 Specific screens have completely unique palettes. This means the whole palette is used to draw the screen (in turn the mouse is not shown).
 
+### Upscaled assets
+The game can be compiled with e.g. `ASSET_MPL=2` parameter to support high definition assets. In this case the game requires an additional mpq file (e.g. `devilx_hd2.mpq`) containing the [high definition assets](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/hdfiles.txt).
+
+The original assets might be upscaled using [Converters(C++)](https://github.com/pionere/devilutionX/tree/master/tools) or you might create/download them yourself.
+
+The format of the high definition assets are the same as the original ones, except for the MIN files and their corresponding CEL files:
+1. The `{CEL FRAME REFERENCE}` in the MIN files do not contain the `{CEL FRAME TYPE}`. The frame type is defined in the corresponding CEL files, where the first BYTE of the `{CEL FRAME DATA}` is the `{CEL FRAME TYPE}`. 
+2. In the original MINs the micros are lines (pairs) from top to bottom. In case of high definition assets the lines are multiple (2 * n) micros and listed from bottom to top.
+3. In the original assets the size of the sub-tiles (block size) varies depending on the dungeon type, the block size in the MIN files of the high definition assets is always the same (8 * 2 * n * n).
