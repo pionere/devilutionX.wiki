@@ -9,7 +9,7 @@
         menu.pal for generic screens, credits.pal for the credits screen.
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* menu move/selection sfx
-* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files):
+* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files)
 	* credit lines
 
 </details>
@@ -36,7 +36,7 @@
 	* action(walk/attack/skill) icons
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* 1 wav file for each dungeon type which contains the music played on levels of the given dungeon type
-* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files):
+* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files)
 	* help lines (colored red if the line starts with $)
 
 </details>
