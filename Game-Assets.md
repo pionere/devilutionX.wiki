@@ -7,8 +7,10 @@
 	background, fonts, buttons, logo, class selector
 	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md):
         menu.pal for generic screens, credits.pal for the credits screen.
- * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
+* sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* menu move/selection sfx
+* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files):
+	* credit lines
 
 </details>
 <details><summary><b>Cutscenes</b></summary>
@@ -34,6 +36,8 @@
 	* action(walk/attack/skill) icons
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* 1 wav file for each dungeon type which contains the music played on levels of the given dungeon type
+* txtfile: .[txt](https://en.wikipedia.org/wiki/Text_file#Unix_text_files):
+	* help lines (colored red if the line starts with $)
 
 </details>
 <details><summary><b>Dungeon</b></summary>
