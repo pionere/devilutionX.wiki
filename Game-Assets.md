@@ -31,7 +31,7 @@
 	* menu button
 	* fonts
 	* belt
-	* flask icons
+	* flask icons** (in vanilla the files don't have frame headers)
 	* durability icons
 	* action(walk/attack/skill) icons
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
@@ -135,7 +135,7 @@
 
 \* CEL file without [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 without [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
-** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header) (only the first frame is used), CL2 with [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
+** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 with [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
 ## Remarks
 * In case of the cl2 files only the first entry from each [frame](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
