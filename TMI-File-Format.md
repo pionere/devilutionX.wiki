@@ -5,7 +5,7 @@ It is similar to SOL File Format, only the flags have different meaning.
 Some of the flags are overlapping. In those cases the TMI values take precedence.
 
 ```
-{SUB-TILE FLAG} {INCREMENTED SUB-TILE INDEX}
+{SUB-TILE FLAG} * {NUMBER OF SUBTILES + 1}
 ```
 
 The bits of the {SUB-TILE FLAG} have the following meaning (starting from lowest bit):
