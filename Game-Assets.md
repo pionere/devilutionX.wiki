@@ -1,3 +1,8 @@
+# Diablo 1 assets
+The assets of Diablo 1 are stored in [MPQ](http://www.zezula.net/en/mpq/main.html) files. They can be extracted by e.g. the [MPQ Editor](http://www.zezula.net/en/mpq/download.html) using a [listfiles.txt](http://www.zezula.net/download/listfiles.zip) file.
+
+The list of necessary MPQ files can be found in the [Installation Guide](https://github.com/pionere/devilutionX/blob/master/docs/installing.md#installing).
+
 # Asset Groups
 
 <details><summary><b>Menu UI</b></summary>
