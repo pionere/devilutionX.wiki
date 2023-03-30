@@ -8,9 +8,9 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 <details><summary><b>Menu UI</b></summary>
 
 * gfxfile:
-	* .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
+	* .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
 	background, fonts, buttons, logo, class selector
-	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md):
+	* .[pal](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/PAL.md):
         menu.pal for generic screens, credits.pal for the credits screen.
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)
 	* menu move/selection sfx
@@ -21,16 +21,16 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 <details><summary><b>Cutscenes</b></summary>
 
 * gfxfile:
-	* .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
+	* .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)*:
 	the static image of the cutscene
-	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md):
+	* .[pal](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/PAL.md):
 	one palette file for each cutscene.  
  * videos: .[smk](https://en.wikipedia.org/wiki/Smacker_video) videos (intro + quests)
 
 </details>
 <details><summary><b>In-Game UI</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)*
+* gfxfile: .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)*
 	* panels (talk/quest/char/inventory/spellbook/teams/golddrop)
 	* cursors** (see Items)
 	* menu button
@@ -47,19 +47,19 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Dungeon</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) (level CEL file for the normal tiles), *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) (CEL file for the special tiles in town\* and in dungeon\*\*)  
-        One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) file per dungeon types which contains the micros of the sub-tile and one optional *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) file might be added to each sub-tile.  
-        When processing a sub-tile, the content of .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) is drawn first.  
-	Then the items/objects/players/monsters are drawn. The content of *s.[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) is drawn at the end.
-	* .[pal](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/PAL.md)  
+* gfxfile: .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) (level CEL file for the normal tiles), *s.[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) (CEL file for the special tiles in town\* and in dungeon\*\*)  
+        One .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) file per dungeon types which contains the micros of the sub-tile and one optional *s.[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) file might be added to each sub-tile.  
+        When processing a sub-tile, the content of .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#422-level-cel-files) is drawn first.  
+	Then the items/objects/players/monsters are drawn. The content of *s.[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#421-regular-cel-files) is drawn at the end.
+	* .[pal](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/PAL.md)  
         ~6 palette files per dungeon type. Randomized, used only one at a time. The last half of the palette is the same in each file to display common assets (items, panels, missiles, players, etc..) properly.
 
 * metadata:
-	* .[min](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) sub-tiles (definition of micro-groups)
-	* .[til](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) tiles (definition of sub-tile quads)
-	* .[sol](https://github.com/pionere/d1-file-formats/blob/sol/PC-Mac/SOL.md) sub-tile flags (blocks path, light, missile etc...)
-	* .[tmi](https://github.com/pionere/devilutionX/wiki/TMI-File-Format) sub-tile draw-flags (transparent, redraw, foliage...)
-	* .[amp](https://github.com/pionere/d1-file-formats/blob/amp/PC-Mac/AMP.md) optional automap types.
+	* .[min](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) sub-tiles (definition of micro-groups)
+	* .[til](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/MIN-TIL.md) tiles (definition of sub-tile quads)
+	* .[sol](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/SOL.md) sub-tile flags (blocks path, light, missile etc...)
+	* .[tmi](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/TMI.md) sub-tile draw-flags (transparent, redraw, foliage...)
+	* .[amp](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/AMP.md) optional automap types.
 
 * mapdata: .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md)  
 	One .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md) file for each setmap or setmap-piece.		
@@ -67,8 +67,8 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Objects</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
-	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per object type containing the image of the object depending on its placement and/or interaction state, or a sequence of images in case of animated objects
+* gfxfile: .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
+	One .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md) file per object type containing the image of the object depending on its placement and/or interaction state, or a sequence of images in case of animated objects
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	One .[wav](https://en.wikipedia.org/wiki/WAV) file which is played only for specific object types.  
 	e.g. when a shrine is activated or a barrel is destroyed.
@@ -76,9 +76,9 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Items</b></summary>
 
-* gfxfile: `Objcurs.cel`** + .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
+* gfxfile: `Objcurs.cel`** + .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
 	`Objcurs.cel` contains the images of the item (in inventory or on cursor) +  
-	One .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md) file per cursor type which contains the drop animation of the item and the item image if it is on the floor (last frame of the drop animation)  
+	One .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md) file per cursor type which contains the drop animation of the item and the item image if it is on the floor (last frame of the drop animation)  
 	special case: MAGIC_ROCK - the drop animation is used as normal animation
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	Two .[wav](https://en.wikipedia.org/wiki/WAV) files per cursor type
@@ -88,8 +88,8 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Players</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
-	9 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _AS_(_ST_)/_AW_(_WL_)/_AT_/_HT_/_LM_/_FM_/_QM_/_DT_/_BL_ suffix
+* gfxfile: .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
+	9 .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _AS_(_ST_)/_AW_(_WL_)/_AT_/_HT_/_LM_/_FM_/_QM_/_DT_/_BL_ suffix
 
 	* per class (Warrior: _W_, Rogue: _R_, Sorceror: _S_, Monk: _M_, Bard: _R_, Barbarian: _W_)
 	* per armor type (Light: _L_, Medium: _M_, Heavy: _H_)
@@ -104,7 +104,7 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Towners</b></summary>
 
-* gfxfile: .[cel](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
+* gfxfile: .[cel](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md)**  
 	a sequence of images to animate the towners
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	greeting sfx + quest messages
@@ -112,11 +112,11 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Monsters</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
-	6 .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _N_/_W_/_A_/_H_/_D_/_S_ suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
+* gfxfile: .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md)**  
+	6 .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md) files with _N_/_W_/_A_/_H_/_D_/_S_ suffix which are used to display the monster when it stands/walks/attacks/got hit/die/perform a special action.  
 	8 groups of images for the 8 directions  
 	e.g. `MonsterN.cl2` (Monster standing)  
-	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)
+	* .[trn](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)
 	One trn file per monster type to alter the color of the monster
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	4 .[wav](https://en.wikipedia.org/wiki/WAV) files with _A_/_H_/_D_/_S_ suffix which are played when the monster
@@ -126,10 +126,10 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 <details><summary><b>Missiles</b></summary>
 
-* gfxfile: .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md)*  
-	One or more .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files. In case of one .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) file the animation is either non-directional, or the frame is selected based on the direction and the animation is 'locked'. In case of multiple .[cl2](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md) files the animation file is selected based on the direction.  
+* gfxfile: .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md)*  
+	One or more .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md) files. In case of one .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md) file the animation is either non-directional, or the frame is selected based on the direction and the animation is 'locked'. In case of multiple .[cl2](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md) files the animation file is selected based on the direction.  
 	e.g. `Scubmisb.cl2` (flare of a Snow Witch), `Fireba5.cl2` (fireball to west), `FArrow9.cl2` (fire-arrow to north)  
-	* .[trn](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)  
+	* .[trn](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/TRN.md) (optional)  
 	One trn file per missile type to alter the color of the missile.
 * sfxfile: .[wav](https://en.wikipedia.org/wiki/WAV)  
 	0 or more .[wav](https://en.wikipedia.org/wiki/WAV) files which are played when the missile is launched.  
@@ -138,12 +138,12 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 </details>
 
 
-\* CEL file without [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 without [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
+\* CEL file without [frame header](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 without [groups](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
-** CEL file with [frame header](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 with [groups](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
+** CEL file with [frame header](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CEL.md#41-cel-frame-header), CL2 with [groups](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md#31-cl2-group-header)
 
 ## Remarks
-* In case of the cl2 files only the first entry from each [frame](https://github.com/savagesteel/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
+* In case of the cl2 files only the first entry from each [frame](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/CL2.md#4-cl2-frame) is used.
 
 ## Palettes
 ### Half-unique palettes
@@ -168,7 +168,7 @@ Specific screens have completely unique palettes. This means the whole palette i
 ### Upscaled assets
 The game can be compiled with e.g. `ASSET_MPL=2` parameter to support high definition assets. In this case the game requires an additional mpq file (e.g. `devilx_hd2.mpq`) containing the [high definition assets](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/hdfiles.txt).
 
-The original assets might be upscaled using [Converters(C++)](https://github.com/pionere/devilutionX/tree/master/tools) or you might create/download them yourself.
+The original assets might be upscaled using [GUI Tools](https://github.com/pionere/d1-graphics-tool/releases), [Converters(C++)](https://github.com/pionere/devilutionX/tree/master/tools) or you might create/download them yourself.
 
 The format of the high definition assets are the same as the original ones, except for the MIN files and their corresponding CEL files:
 1. The `{CEL FRAME REFERENCE}` in the MIN files do not contain the `{CEL FRAME TYPE}`. The frame type is defined in the corresponding CEL files, where the first BYTE of the `{CEL FRAME DATA}` is the `{CEL FRAME TYPE}`. 
