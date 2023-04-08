@@ -61,8 +61,8 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 	* .[tmi](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/TMI.md) sub-tile draw-flags (transparent, redraw, foliage...)
 	* .[amp](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/AMP.md) optional automap types.
 
-* mapdata: .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md)  
-	One .[dun](https://github.com/pionere/d1-file-formats/blob/dun/PC-Mac/DUN.md) file for each setmap or setmap-piece.		
+* mapdata: .[dun](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/DUN.md)  
+	One .[dun](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/DUN.md) file for each setmap or setmap-piece.		
 
 </details>
 <details><summary><b>Objects</b></summary>
