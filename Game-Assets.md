@@ -150,10 +150,15 @@ The list of necessary MPQ files can be found in the [Installation Guide](https:/
 * main menu
 * dungeon levels
 
+#### _Color groups_
 Normally the upper 128 bytes (and the first byte) of the palette is shared throughout of the game. These colors are used to draw generic assets like UI, cursor, players, monsters, items, missiles. The first byte is always black, while the upper 128 bytes are shades of blue(8), red(8), yellow(8), orange(8), beige(16), light-blue(16), light-yellow(16), light-orange(16), light-red(16) and gray(16).
 
+#### _Light_
+The game engine uses a light-system which handles the colors in groups. Each group of the non-shared colors consists of 16 colors. In order to get the best result, the lightness of the colors in these groups should be linear.
+
+#### _Reserved colors_
 The lower 127 bytes are context specific colors. These are used to draw the dungeon, the pages of the main menu, etc...
-Some colors are reserved for special effects in dungeon:
+The first color is always black. Additionally some colors are reserved for special effects in dungeon:
 * Caves (1-31): lava flow
 * Hell (1-31): chaos/boiling
 * Nest (1-31): acid lakes
@@ -165,7 +170,10 @@ Some colors are reserved for special effects in dungeon:
 
 Specific screens have completely unique palettes. This means the whole palette is used to draw the screen (in turn the mouse is not shown).
 
-### Upscaled assets
+## Dungeon files
+Setmaps and map-fragments ([DUN-files](https://github.com/pionere/d1-file-formats/blob/master/PC-Mac/DUN.md)) can have two versions to support map modifications during game-play. In this case the content of first map is mostly ignored except for the tiles and its protections. The second file must contain the subtile-protections, the monsters and the objects.
+
+## Upscaled assets
 The game can be compiled with e.g. `ASSET_MPL=2` parameter to support high definition assets. In this case the game requires an additional mpq file (e.g. `devilx_hd2.mpq`) containing the [high definition assets](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/hdfiles.txt).
 
 The original assets might be upscaled using [GUI Tools](https://github.com/pionere/d1-graphics-tool/releases), [Converters(C++)](https://github.com/pionere/devilutionX/tree/master/tools) or you might create/download them yourself.
