@@ -1,15 +1,7 @@
 Run the DevilutionX executable with additional parameters to change its behavior. For in-game options see [diablo.ini-guide](https://github.com/pionere/devilutionX/wiki/DevilutionX-diablo.ini-configuration-guide).
 
-[[Help]](#Help)
 [[Config path and files]](#ConfigDir)
 [[Game options]](#Game)
-
-# [Help]
-
-
-### `-h, --help`
-The game will run and show a text help screen that briefly explains the arguments and then will terminate.
-
 
 # [ConfigDir]
 
