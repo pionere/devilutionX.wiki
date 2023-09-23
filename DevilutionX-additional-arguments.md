@@ -7,16 +7,12 @@ Run the DevilutionX executable with additional parameters to change its behavior
 
 
 ### `--data-dir`
-The game will run searching for the data files (`diabdat.mpq`, `hellfire.mpq`, etc.) in the specified folder path. This argument is used for both Diablo and Hellfire. This means that if you wish to play Hellfire, its .mpq  files must be located in the same path as `diabdat.mpq`.
+The game will search for the data files (`diabdat.mpq`, `hellfire.mpq`, etc.) in the specified folder path.
 
 
 ### `--save-dir `          
-The game will run and use the specified path after the argument as a save folder. Might need to be run with administrator permissions to be able to save in the desired path.
-
-
-### `--config-dir`
-The game will run looking in the specified folder for the [diablo.ini](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/diablo.ini) configuration file. If the file doesn’t exist one will be created. Might need administrator permissions to write in the desired folder.
-
+The game will use the specified path as a work folder. Might need to be run with administrator permissions to be able to save in the desired path.
+The save files, the [configuration file](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/diablo.ini) and the captured screenshots are going to be stored here.
 
 # [Game]
 
