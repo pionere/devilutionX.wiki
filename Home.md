@@ -11,6 +11,7 @@ Welcome to the DevilutionX wiki!
 
 [Game Assets](https://github.com/pionere/devilutionX/wiki/Game-Assets)  
 [D1 Graphics Tool](https://github.com/pionere/d1-graphics-tool)  
+[Modeling Tools](https://github.com/diasurgical/modding-tools/tree/master/Modeling)  
 [Converters(C++)](https://github.com/pionere/devilutionX/tree/master/tools)  
 [Converters(Go/Shell)](https://github.com/mewspring/pngs2cel)
 
