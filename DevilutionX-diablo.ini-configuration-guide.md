@@ -40,16 +40,29 @@ Beware! It affects not only the player but also the monsters.
 When enabled mouse is locked to the game window.
 
 # [Graphics]
-### `Width=640`
-### `Height=480`
-These settings affect the game's internal resolution and determine your view area.
-You can now easily change to your desired view area by changing the values.
-_Note:_ This is not the same as screen resolution, see [Upscaling](#upscale1) or [Fit to Screen](#fit-to-screen1)
-
+#### _Generic_
 ### `Fullscreen=1`
 0=Windowed, 1=Fullscreen;
 This sets the game to run in Windowed or Fullscreen.
 
+### `FPS Limiter=1`
+0=disabled, 1=enabled;
+When enabled FPS is limited to avoid high CPU load. When disabled the FPS will go as high as your CPU will allow.
+
+### `Show FPS=0`
+0=disabled, 1=enabled;
+When enabled an FPS counter is displayed on the top left corner.
+
+### `Gamma Correction=100`
+Min=100, Max=30;
+Adjust game brightness setting the lower the number the brighter the screen.
+
+### `Color Cycling=1`
+0=disabled, 1=enabled;
+Enable color cycling effect used for water, lava, and acid animation.
+
+##
+#### _SDL2 only_
 ### `Upscale=1`
 0=disabled, 1=enabled;
 Enable image scaling from the game's internal resolution to your monitor resolution, this also allowing for window resizing. If disabled the game will instead change your monitor resolution to match the internal Width and Height.
@@ -69,22 +82,6 @@ Enables optional filters to the output image when upscaling.
 ### `Vertical Sync=1`
 0=disabled, 1=enabled;
 Forces waiting for Vertical Sync. Prevents tearing effect when drawing a frame. Disabling it can help with mouse lag on some systems.
-
-### `FPS Limiter=1`
-0=disabled, 1=enabled;
-When enabled FPS is limited to avoid high CPU load. When disabled the FPS will go as high as your CPU will allow.
-
-### `Show FPS=0`
-0=disabled, 1=enabled;
-When enabled an FPS counter is displayed on the top left corner.
-
-### `Gamma Correction=100`
-Min=100, Max=30;
-Adjust game brightness setting the lower the number the brighter the screen.
-
-### `Color Cycling=1`
-0=disabled, 1=enabled;
-Enable color cycling effect used for water, lava, and acid animation.
 
 # [Audio]
 ### `Sound Volume=0`
