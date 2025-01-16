@@ -45,13 +45,9 @@ When enabled mouse is locked to the game window.
 0=Windowed, 1=Fullscreen;
 This sets the game to run in Windowed or Fullscreen.
 
-### `FPS Limiter=1`
-0=disabled, 1=enabled;
-When enabled FPS is limited to avoid high CPU load. When disabled the FPS will go as high as your CPU will allow.
-
-### `Show FPS=0`
-0=disabled, 1=enabled;
-When enabled an FPS counter is displayed on the top left corner.
+### `Frame Rate Control=1`
+0=disabled, 1=vsync, 2=fps limiter;
+When enabled the CPU load is reduced by either using VSync (requires SDL2) or an built-in FPS limiter.
 
 ### `Gamma Correction=100`
 Min=100, Max=30;
@@ -78,10 +74,6 @@ Scales the image using whole number pixel ratio. If `Fit to Screen` is enabled a
 ### `Scaling Quality=2`
 0=nearest neighbor, 1=bilinear, 2=anisotropic;
 Enables optional filters to the output image when upscaling.
-
-### `Vertical Sync=1`
-0=disabled, 1=enabled;
-Forces waiting for Vertical Sync. Prevents tearing effect when drawing a frame. Disabling it can help with mouse lag on some systems.
 
 # [Audio]
 ### `Sound Volume=0`
