@@ -182,3 +182,11 @@ The format of the high definition assets are the same as the original ones, exce
 1. The `{CEL FRAME REFERENCE}` in the MIN files do not contain the `{CEL FRAME TYPE}`. The frame type is defined in the corresponding CEL files, where the first BYTE of the `{CEL FRAME DATA}` is the `{CEL FRAME TYPE}`. 
 2. In the original MINs the micros are lines (pairs) from top to bottom. In case of high definition assets the lines are multiple (2 * n) micros and listed from bottom to top.
 3. In the original assets the size of the sub-tiles (block size) varies depending on the dungeon type, the block size in the MIN files of the high definition assets is always the same (8 * 2 * n * n).
+
+Steps to use upscaled assets:
+1. extract base mpqs to a temporary folder (`folderA`)
+2. extract devilx.mpq to `folderA`
+3. upscale the assets in `folderA` with [GUI Tools](https://github.com/pionere/d1-graphics-tool/releases) setting the game's folder as a destination
+4. use the patcher to:
+  * patch the non-upscaled files
+  * merge the assets either to a single MPQ or just into the `devilx_hdX.mpq`
