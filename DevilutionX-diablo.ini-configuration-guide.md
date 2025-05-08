@@ -63,14 +63,6 @@ Enable color cycling effect used for water, lava, and acid animation.
 0=disabled, 1=enabled;
 Enable image scaling from the game's internal resolution to your monitor resolution, this also allowing for window resizing. If disabled the game will instead change your monitor resolution to match the internal Width and Height.
 
-### `Fit to Screen=1`
-0=disabled, 1=enabled;
-Automatically adjust the game window to your current desktop screen aspect ratio and resolution.
-
-### `Integer Scaling=0`
-0=disabled, 1=enabled;
-Scales the image using whole number pixel ratio. If `Fit to Screen` is enabled and your monitor is not a multiple of the internal resolution, the internal resolution will be expanded to commodate it. For example, 1920x1080 would result in a 2x scaling of a 960x540 view area. Or alternatively, 640x480 scaled 2x, resulting in 1280x960 with black boarders if `Fit to Screen` is disabled.
-
 ### `Scaling Quality=2`
 0=nearest neighbor, 1=bilinear, 2=anisotropic;
 Enables optional filters to the output image when upscaling.
