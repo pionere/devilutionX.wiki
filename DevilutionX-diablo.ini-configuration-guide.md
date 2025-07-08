@@ -20,6 +20,7 @@ The values next to the configuration entry are the defaults as the game generate
 [[NetMsg]](#NetMsg)
 [[Controller]](#Controller)
 [[Controls]](#Controls)
+[[Gamepad]](#Gamepad)
 
 # [Diablo]
 ### `Intro=1`
@@ -138,4 +139,32 @@ Map left-mouse click to the primary action (attack, move, etc...).
 Map right-mouse click to the secondary action (attack, move, etc...).  
 ### ...  
 ### `ButtonFF=`
+
+# [Gamepad]
+Sample configurations for buttons in the menu and in the game:
+~~~
+menu.00.size=67
+menu.00.x=0
+menu.00.y=137
+menu.00.key=37
+menu.00.frame=2
+menu.00.label=76
+
+game.00.size=67
+game.00.x=0
+game.00.y=137
+game.00.key=30
+game.00.frame=10
+game.00.label=76
+~~~
+Prefix is either `menu` or `game`.  
+The index is a number which is always two characters long (must be `00`..`15`)  
+Suffixes:  
+`size`: must be `67` unless a special TouchBtn.CEL is provided. If it is zero the remaining entries (buttons with higher indices) are ignored.  
+`x`, `y`: the (lower left) screen-coordinates of the button.  
+`key`: the virtual keycode of the button (see https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)  
+`frame`: frame index in TouchBtn.CEL . It must be `1`..`10` unless a special TouchBtn.CEL is provided.  
+`label`: character overlay for the button (optional)
+
 See details in [diablo.ini](https://github.com/pionere/devilutionX/blob/master/Packaging/resources/diablo.ini)
+
